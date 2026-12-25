@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
+  <title id="title">How the agent handles one application</title>
+  <desc id="desc">Inspect, fill and verify each page. Advance to the next page only if permitted. Missing answers or a blocked submission stop the application for review. After a permitted submit, distinguish confirmation, no clear response and an explicit site error.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; text-anchor: middle }
+      .head { font-size: 21px; font-weight: 700; fill: #142e47 }
+      .body { font-size: 17px; fill: #435a6e }
+      .edge { font-size: 16px; font-weight: 600 }
+      .route { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7Z" fill="#44668b"/>
+    </marker>
+    <marker id="hold" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7Z" fill="#ac661a"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="362" rx="16" fill="#f6f9fd" stroke="#d6e2ee"/>
+
+  <!-- Repeat the page loop until the application reaches its final step. -->
+  <g class="route" stroke="#44668b" marker-end="url(#arrow)">
+    <path d="M346 72V45q0-10-10-10H127q-10 0-10 10v21"/>
+    <path d="M210 118h37"/><path d="M439 118h72"/><path d="M707 118h37"/>
+  </g>
+  <g class="edge" fill="#365679">
+    <rect x="158" y="21" width="147" height="28" fill="#f6f9fd"/>
+    <text x="231" y="41">Next page</text>
+    <text x="478" y="59">Final page</text>
+    <text x="730" y="59">Allowed</text>
+  </g>
+  <g stroke="#b8cde8" stroke-width="1.5" fill="#fff">
+    <rect x="24" y="72" width="186" height="92" rx="12"/>
+    <rect x="253" y="72" width="186" height="92" rx="12"/>
+  </g>
+  <path d="M539 72h146l22 46-22 46H539l-22-46z" fill="#e2edff" stroke="#94b5eb" stroke-width="1.5"/>
+  <rect x="750" y="72" width="186" height="92" rx="12" fill="#193650"/>
+  <g class="head">
+    <text x="117" y="111">Read page</text>
+    <text x="346" y="111">Fill and verify</text>
+    <text x="612" y="111">Submit gate</text>
+    <text x="843" y="111" fill="#fff">Submit</text>
+  </g>
+  <g class="body">
+    <text x="117" y="138">Fields and options</text>
+    <text x="346" y="138">Check saved values</text>
+    <text x="612" y="138">Policy and config</text>
+    <text x="843" y="138" fill="#d5e3ef">Check the result</text>
+  </g>
+
+  <!-- A failed form check or a denied submission stops before the click. -->
+  <g class="route" stroke="#ac661a">
+    <path d="M612 164v32q0 10-10 10H178q-10 0-10 10v37" marker-end="url(#hold)"/>
+    <path d="M346 164v42"/>
+    <circle cx="346" cy="206" r="3" fill="#ac661a"/>
+  </g>
+  <g class="edge" fill="#915215">
+    <text x="244" y="195">Unresolved field</text>
+    <text x="504" y="195">Disabled or denied</text>
+  </g>
+  <path class="route" stroke="#44668b" d="M843 164v62"/>
+  <g class="route" stroke="#44668b" marker-end="url(#arrow)">
+    <path d="M843 226H438q-9 0-9 9v18"/>
+    <path d="M633 226v27"/><path d="M843 226v27"/>
+  </g>
+  <g fill="#44668b"><circle cx="633" cy="226" r="4"/><circle cx="843" cy="226" r="4"/></g>
+
+  <rect x="24" y="259" width="288" height="81" rx="12" fill="#fff1d9" stroke="#e9c78c"/>
+  <rect x="334" y="259" width="190" height="81" rx="12" fill="#d9f5ea" stroke="#9edcc6"/>
+  <rect x="538" y="259" width="190" height="81" rx="12" fill="#fff1d9" stroke="#e9c78c"/>
+  <rect x="742" y="259" width="194" height="81" rx="12" fill="#fce8e5" stroke="#e6b7ae"/>
+  <g class="head">
+    <text x="168" y="292" fill="#82480e">Stop for review</text>
+    <text x="429" y="292" fill="#076353">Confirmed</text>
+    <text x="633" y="292" fill="#82480e">Unconfirmed</text>
+    <text x="839" y="292" fill="#973f35">Site error</text>
+  </g>
+  <g class="body">
+    <text x="168" y="319">No submission attempt</text>
+    <text x="429" y="319">Log the submission</text>
+    <text x="633" y="319">Verify before retry</text>
+    <text x="839" y="319">Record the error</text>
+  </g>
+</svg>

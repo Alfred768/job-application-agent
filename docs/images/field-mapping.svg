@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" aria-labelledby="title desc">
+  <title id="title">Five ATS selectors map to one email field</title>
+  <desc id="desc">The Greenhouse, Workday, Lever, iCIMS and Taleo adapters match different HTML selectors to the email key. Playwright fills the field with the profile email and checks the saved value. The address shown is fictional.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif }
+      .label { fill: #49617a; font-size: 15px; font-weight: 700; letter-spacing: 1.6px }
+      .platform { fill: #193650; font-weight: 600; font-size: 18px }
+      .code text { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 16px; fill: #224f99 }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="295" rx="16" fill="#f6f9fd" stroke="#d6e2ee"/>
+  <g class="label">
+    <text x="39" y="37">PLATFORM</text>
+    <text x="194" y="37">EXAMPLE SELECTOR</text>
+    <text x="811" y="37" text-anchor="middle">PROFILE LOOKUP</text>
+  </g>
+  <rect x="22" y="54" width="558" height="220" rx="10" fill="#fff" stroke="#c7d9ea"/>
+  <path d="M22 98H580M22 142H580M22 186H580M22 230H580M175 54V274" stroke="#dce6ef"/>
+  <g class="platform">
+    <text x="39" y="82">Greenhouse</text>
+    <text x="39" y="126">Workday</text>
+    <text x="39" y="170">Lever</text>
+    <text x="39" y="214">iCIMS</text>
+    <text x="39" y="258">Taleo</text>
+  </g>
+  <g class="code" style="font-family: Menlo, Consolas, monospace">
+    <text x="194" y="82">input[name="job_application[email]"]</text>
+    <text x="194" y="126">[data-automation-id="email"]</text>
+    <text x="194" y="170">input[name="email"]</text>
+    <text x="194" y="214">#email</text>
+    <text x="194" y="258">#Email</text>
+  </g>
+
+  <!-- Each selector resolves to the same profile key. -->
+  <g fill="none" stroke="#658dbb" stroke-width="2.4">
+    <path d="M580 76h32q12 0 12 12v152q0 12-12 12h-32"/>
+    <path d="M580 120h44M580 164h93M580 208h44"/>
+  </g>
+  <g fill="#386eb1">
+    <circle cx="580" cy="76" r="4"/><circle cx="580" cy="120" r="4"/>
+    <circle cx="580" cy="164" r="4"/><circle cx="580" cy="208" r="4"/>
+    <circle cx="580" cy="252" r="4"/><path d="m667 156 14 8-14 8z"/>
+  </g>
+  <rect x="686" y="54" width="250" height="220" rx="10" fill="#193650"/>
+  <g text-anchor="middle">
+    <text x="811" y="101" style="font-family: Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#a3efdc">profile.email</text>
+    <path d="M811 116v25m-7-7 7 7 7-7" stroke="#a8c5dd" fill="none" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="706" y="157" width="210" height="44" rx="6" fill="#fff"/>
+    <text x="811" y="185" fill="#193650" font-size="18">alex@example.com</text>
+    <path d="m730 233 5 5 10-11" stroke="#81e4c9" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="831" y="239" font-size="17" fill="#e0f5ef">Read back value</text>
+  </g>
+</svg>

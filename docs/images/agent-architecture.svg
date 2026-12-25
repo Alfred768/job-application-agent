@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" aria-labelledby="title desc">
+  <title id="title">A single round of the Job Application Agent</title>
+  <desc id="desc">Given the latest observation, Agent Core chooses a tool call. Policy Gate can deny it, or allow Controlled Execution to run a tool. The outcome becomes a new observation, updates memory and informs the next round.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#9dc5de" opacity=".15"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; text-anchor: middle }
+      .head { font-size: 21px; font-weight: 700; fill: #f5faff }
+      .body { font-size: 17px; fill: #c1d6e7 }
+      .edge { font-size: 16px; font-weight: 600; fill: #c1d6e7 }
+      .route { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7Z" fill="#a7c9ed"/>
+    </marker>
+    <marker id="back" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7Z" fill="#81e4c9"/>
+    </marker>
+    <marker id="deny" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7Z" fill="#f6c37a"/>
+    </marker>
+  </defs>
+  <rect width="960" height="338" rx="16" fill="#0f2339"/>
+  <rect width="960" height="338" rx="16" fill="url(#dots)"/>
+  <g stroke-width="1.4">
+    <rect x="26" y="28" width="245" height="94" rx="12" fill="#deebff" stroke="#aecbfb"/>
+    <path d="M384 28h192l25 47-25 47H384l-25-47z" fill="#d9f6ed" stroke="#92dfc7"/>
+    <g fill="#193650" stroke="#476883">
+      <rect x="687" y="28" width="247" height="94" rx="12"/>
+      <rect x="687" y="216" width="247" height="94" rx="12"/>
+      <rect x="359" y="216" width="242" height="94" rx="12"/>
+      <rect x="26" y="216" width="245" height="94" rx="12"/>
+    </g>
+  </g>
+
+  <!-- Both an executed call and a denial produce feedback for the agent. -->
+  <g class="route" stroke="#a7c9ed" marker-end="url(#arrow)">
+    <path d="M271 75h81"/><path d="M601 75h79"/><path d="M810 122v87"/>
+  </g>
+  <path class="route" d="M480 122v87" stroke="#f6c37a" stroke-dasharray="5 6" marker-end="url(#deny)"/>
+  <g class="route" stroke="#81e4c9" marker-end="url(#back)">
+    <path d="M687 263h-79"/><path d="M359 263h-81"/><path d="M148 216v-87"/>
+  </g>
+  <g class="edge">
+    <text x="314" y="61">Tool call</text>
+    <text x="644" y="61">Allow</text>
+    <text x="849" y="175">Run</text>
+    <text x="527" y="175" fill="#f6c37a">Deny</text>
+    <text x="644" y="249" fill="#81e4c9">Result</text>
+    <text x="218" y="175" fill="#81e4c9">Next round</text>
+  </g>
+  <g class="head">
+    <text x="148" y="69" fill="#153e7c">Agent Core</text>
+    <text x="480" y="69" fill="#075748">Policy Gate</text>
+    <text x="810" y="69">Controlled Execution</text>
+    <text x="810" y="257">Tools</text>
+    <text x="480" y="257">Perception</text>
+    <text x="148" y="257">Memory update</text>
+  </g>
+  <g class="body">
+    <text x="148" y="97" fill="#264f83">Choose a planned action</text>
+    <text x="480" y="97" fill="#175f55">Check permissions</text>
+    <text x="810" y="97">Dispatch approved calls</text>
+    <text x="810" y="285">Job sources, ATS, SQLite</text>
+    <text x="480" y="285">Build a new observation</text>
+    <text x="148" y="285">Store the round’s result</text>
+  </g>
+</svg>

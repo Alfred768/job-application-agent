@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" aria-labelledby="title desc">
+  <title id="title">From job listings to the application ledger</title>
+  <desc id="desc">Prepare imports jobs, filters duplicates, ranks eligible roles and pairs each with an original resume. Execute fills the form and checks the outcome. Report summarizes confirmed submissions and blockers.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; text-anchor: middle }
+      .stage { font-size: 15px; font-weight: 700; letter-spacing: 1.8px }
+      .head { font-size: 21px; font-weight: 700; fill: #142e47 }
+      .body { font-size: 18px; fill: #435a6e }
+      .icon { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="256" rx="16" fill="#f6f9fd" stroke="#d6e2ee"/>
+  <g class="stage">
+    <rect x="16" y="16" width="552" height="35" rx="7" fill="#deebff"/>
+    <text x="292" y="39" fill="#214f9d">PREPARE</text>
+    <rect x="578" y="16" width="178" height="35" rx="7" fill="#d5f3ea"/>
+    <text x="667" y="39" fill="#076353">EXECUTE</text>
+    <rect x="766" y="16" width="178" height="35" rx="7" fill="#dfe7ef"/>
+    <text x="855" y="39" fill="#2a465e">REPORT</text>
+  </g>
+  <g class="icon" stroke="#849cb3">
+    <path d="M149 103h98m-8-8 8 8-8 8M337 103h98m-8-8 8 8-8 8M525 103h98m-8-8 8 8-8 8M713 103h98m-8-8 8 8-8 8"/>
+  </g>
+  <g fill="#285ebb">
+    <circle cx="104" cy="103" r="33"/><circle cx="292" cy="103" r="33"/><circle cx="480" cy="103" r="33"/>
+  </g>
+  <circle cx="667" cy="103" r="33" fill="#087765"/>
+  <circle cx="855" cy="103" r="33" fill="#193650"/>
+  <g class="icon" stroke="#fff">
+    <!-- Job listings, ranked list, file, browser, and summary. -->
+    <g transform="translate(104 103)">
+      <rect x="-17" y="-10" width="34" height="24" rx="4"/>
+      <path d="M-7-10v-4q0-3 3-3h8q3 0 3 3v4M-17-2q17 9 34 0M0 1v4"/>
+    </g>
+    <path d="M276 90h20m-20 11h14m-14 11h8m20-21v25m-7-7 7 7 7-7"/>
+    <g transform="translate(480 103)">
+      <path d="M-12-17H4l9 9v25h-25zM4-17v9h9M-6 0H6M-6 7h8"/>
+    </g>
+    <g transform="translate(667 103)">
+      <rect x="-17" y="-14" width="34" height="28" rx="4"/>
+      <path d="M-17-6h34M-7 4l5 5 10-10"/>
+    </g>
+    <path d="M840 87v31h31m-23-8v-8m9 8V90m9 20V97"/>
+  </g>
+  <g class="head">
+    <text x="104" y="173">Import jobs</text>
+    <text x="292" y="173">Shortlist</text>
+    <text x="480" y="173">Select a PDF</text>
+    <text x="667" y="173">Apply</text>
+    <text x="855" y="173">Review results</text>
+  </g>
+  <g class="body">
+    <text x="104" y="204">Read feeds and</text><text x="104" y="227">job boards</text>
+    <text x="292" y="204">Remove duplicates</text><text x="292" y="227">and rank by fit</text>
+    <text x="480" y="204">Match the original</text><text x="480" y="227">resume to the job</text>
+    <text x="667" y="204">Fill the form and</text><text x="667" y="227">check the result</text>
+    <text x="855" y="204">See confirmations</text><text x="855" y="227">and blockers</text>
+  </g>
+</svg>

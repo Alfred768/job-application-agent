@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" aria-labelledby="title desc">
+  <title id="title">One candidate profile fills two different ATS forms</title>
+  <desc id="desc">Illustrative example. Alex Rivera's profile supplies first name, last name and email to Greenhouse and the corresponding fields on a Workday application. The original PDF is attached on Greenhouse.</desc>
+  <defs>
+    <linearGradient id="navy" x2="1" y2="0.65">
+      <stop stop-color="#132d44"/>
+      <stop offset="1" stop-color="#0b192e"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#9dc5de" opacity=".18"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif }
+      .field { fill: #233b52; font-size: 18px }
+      .label { fill: #435a6e; font-size: 16px; font-weight: 500 }
+      .brand { font-size: 25px; font-weight: 700; letter-spacing: -.6px }
+      .line { stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    </style>
+  </defs>
+
+  <rect width="960" height="378" rx="18" fill="url(#navy)"/>
+  <rect width="960" height="378" rx="18" fill="url(#grid)"/>
+
+  <!-- A single local source branches to the two example forms. -->
+  <rect x="32" y="51" width="290" height="276" rx="16" fill="#193650" stroke="#476379"/>
+  <text x="56" y="87" font-size="15" font-weight="700" letter-spacing="2" fill="#b9d3e8">SAMPLE PROFILE</text>
+  <g class="line" stroke="#b9d3e8" transform="translate(278 70)">
+    <rect x="2" y="8" width="16" height="12" rx="3"/>
+    <path d="M5 8V6a5 5 0 0 1 10 0v2m-5 5v2"/>
+  </g>
+  <circle cx="80" cy="142" r="25" fill="#a3efdc"/>
+  <text x="80" y="149" text-anchor="middle" fill="#104f4a" font-size="19" font-weight="700">AR</text>
+  <text x="119" y="150" font-size="26" font-weight="700" fill="#fff">Alex Rivera</text>
+  <g class="line" stroke="#b9d3e8">
+    <rect x="57" y="191" width="21" height="16" rx="3"/>
+    <path d="m58 193 9.5 7 9.5-7"/>
+  </g>
+  <text x="91" y="205" font-size="19" fill="#e5f1fc">alex@example.com</text>
+  <path d="M56 231H298" stroke="#476379"/>
+  <g transform="translate(56 250)">
+    <path d="M4 0h22l11 11v33H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4" fill="#f8fbff"/>
+    <path d="M26 0v11h11" fill="#9fbbd6"/>
+    <rect x="-4" y="17" width="36" height="19" rx="3" fill="#c84849"/>
+    <text x="14" y="31" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">PDF</text>
+  </g>
+  <text x="109" y="268" fill="#fff" font-size="20" font-weight="600">resume.pdf</text>
+  <text x="109" y="291" fill="#bdd4e6" font-size="16">Original file</text>
+  <path d="M322 189h29q16 0 16-16v-57q0-16 16-16h26" fill="none" stroke="#7ce2c5" stroke-width="3"/>
+  <path d="M322 189h29q16 0 16 16v57q0 16 16 16h26" fill="none" stroke="#89baff" stroke-width="3"/>
+  <circle cx="322" cy="189" r="6" fill="#f5fbff" stroke="#193650" stroke-width="2"/>
+  <path d="m402 93 13 7-13 7" fill="#7ce2c5"/>
+  <path d="m402 271 13 7-13 7" fill="#89baff"/>
+
+  <!-- Greenhouse: form inputs and a selected file. -->
+  <g transform="translate(422 22)">
+    <rect width="514" height="155" rx="13" fill="#fff"/>
+    <text class="brand" x="22" y="40" fill="#006b55">Greenhouse</text>
+    <g transform="translate(337 14)">
+      <rect width="156" height="34" rx="17" fill="#e0f6ed"/>
+      <path class="line" d="m17 17 4 4 8-9" stroke="#087654"/>
+      <text x="39" y="23" font-size="17" font-weight="600" fill="#11684f">resume.pdf</text>
+    </g>
+    <g class="label">
+      <text x="22" y="82">First Name</text>
+      <text x="155" y="82">Last Name</text>
+      <text x="289" y="82">Email</text>
+    </g>
+    <g fill="#f8fbfb" stroke="#abcbc4" stroke-width="1.25">
+      <rect x="22" y="92" width="122" height="42" rx="7"/>
+      <rect x="155" y="92" width="123" height="42" rx="7"/>
+      <rect x="289" y="92" width="204" height="42" rx="7"/>
+    </g>
+    <g class="field">
+      <text x="34" y="119">Alex</text>
+      <text x="167" y="119">Rivera</text>
+      <text x="301" y="119">alex@example.com</text>
+    </g>
+  </g>
+
+  <!-- Workday: the same facts appear on a step in a longer application. -->
+  <g transform="translate(422 201)">
+    <rect width="514" height="155" rx="13" fill="#fff"/>
+    <text class="brand" x="22" y="40" fill="#1e53a4">Workday</text>
+    <text x="240" y="37" font-size="17" font-weight="600" fill="#315783">My Information</text>
+    <path d="M381 31h104" stroke="#d1dfef" stroke-width="3"/>
+    <circle cx="381" cy="31" r="8" fill="#2f66c3"/>
+    <g fill="#d1dfef">
+      <circle cx="416" cy="31" r="6"/><circle cx="451" cy="31" r="6"/><circle cx="486" cy="31" r="6"/>
+    </g>
+    <g class="label">
+      <text x="22" y="82">Given Name</text>
+      <text x="155" y="82">Family Name</text>
+      <text x="289" y="82">Email Address</text>
+    </g>
+    <g fill="#f8faff" stroke="#b4c6dd" stroke-width="1.25">
+      <rect x="22" y="92" width="122" height="42" rx="3"/>
+      <rect x="155" y="92" width="123" height="42" rx="3"/>
+      <rect x="289" y="92" width="204" height="42" rx="3"/>
+    </g>
+    <g class="field">
+      <text x="34" y="119">Alex</text>
+      <text x="167" y="119">Rivera</text>
+      <text x="301" y="119">alex@example.com</text>
+    </g>
+  </g>
+</svg>
