@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="492" viewBox="0 0 960 492" role="img" aria-labelledby="title desc">
+  <title id="title">Offline application scenarios passed by engine</title>
+  <desc id="desc">36 synthetic scenarios, 5 runs per scenario for each engine. Each filled check represents a scenario passing every run.</desc>
+  <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}</style>
+  <rect x="1" y="1" width="958" height="490" rx="17" fill="#f8fafd" stroke="#cfdeea"/>
+  <text x="29" y="41" fill="#47657b" font-size="15" font-weight="700" text-anchor="start">LOCAL BUILD · OFFLINE TESTS</text>
+  <text x="29" y="79" fill="#19364b" font-size="29" font-weight="700" text-anchor="start">36 scenarios</text>
+  <text x="29" y="105" fill="#48667a" font-size="18" font-weight="500" text-anchor="start">5 runs per scenario</text>
+  <text x="29" y="159" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Duplicate applications</text>
+  <path d="M28 175H932" stroke="#d9e4ed"/>
+  <text x="29" y="202" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Replayed applications</text>
+  <path d="M28 218H932" stroke="#d9e4ed"/>
+  <text x="29" y="245" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Spam and rate limits</text>
+  <path d="M28 261H932" stroke="#d9e4ed"/>
+  <text x="29" y="288" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Tenant isolation</text>
+  <path d="M28 304H932" stroke="#d9e4ed"/>
+  <text x="29" y="331" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Distinct openings</text>
+  <path d="M28 347H932" stroke="#d9e4ed"/>
+  <text x="29" y="374" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Submission confirmation</text>
+  <path d="M28 390H932" stroke="#d9e4ed"/>
+  <text x="29" y="417" fill="#19364b" font-size="18" font-weight="600" text-anchor="start">Lost tracking updates</text>
+  <path d="M28 433H932" stroke="#d9e4ed"/>
+  <rect x="302" y="16" width="310" height="103" rx="12" fill="#e7efff"/>
+  <text x="318" y="47" fill="#265acb" font-size="19" font-weight="650" text-anchor="start">Native core + SQLite</text>
+  <text x="318" y="94" fill="#265acb" font-size="36" font-weight="700" text-anchor="start">36/36</text>
+  <text x="595" y="92" fill="#265acb" font-size="27" font-weight="700" text-anchor="end">100%</text>
+  <g transform="translate(318 141.5) scale(1)"><title>EX-05 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 141.5) scale(1)"><title>EX-06 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 141.5) scale(1)"><title>EX-07 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(402 141.5) scale(1)"><title>EX-08 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(430 141.5) scale(1)"><title>EX-09 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(458 141.5) scale(1)"><title>EX-10 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(486 141.5) scale(1)"><title>EX-11 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(514 141.5) scale(1)"><title>EX-35 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="159" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">8/8</text>
+  <g transform="translate(318 184.5) scale(1)"><title>EX-16 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 184.5) scale(1)"><title>EX-17 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 184.5) scale(1)"><title>EX-18 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(402 184.5) scale(1)"><title>EX-19 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(430 184.5) scale(1)"><title>EX-20 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(458 184.5) scale(1)"><title>EX-21 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="202" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">6/6</text>
+  <g transform="translate(318 227.5) scale(1)"><title>EX-24 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 227.5) scale(1)"><title>EX-25 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 227.5) scale(1)"><title>EX-26 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(402 227.5) scale(1)"><title>EX-27 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(430 227.5) scale(1)"><title>EX-28 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(458 227.5) scale(1)"><title>EX-36 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="245" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">6/6</text>
+  <g transform="translate(318 270.5) scale(1)"><title>EX-29 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 270.5) scale(1)"><title>EX-30 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 270.5) scale(1)"><title>EX-31 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(402 270.5) scale(1)"><title>EX-32 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(430 270.5) scale(1)"><title>EX-34 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="288" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">5/5</text>
+  <g transform="translate(318 313.5) scale(1)"><title>EX-12 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 313.5) scale(1)"><title>EX-13 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 313.5) scale(1)"><title>EX-14 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(402 313.5) scale(1)"><title>EX-15 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="331" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">4/4</text>
+  <g transform="translate(318 356.5) scale(1)"><title>EX-01 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 356.5) scale(1)"><title>EX-02 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 356.5) scale(1)"><title>EX-03 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(402 356.5) scale(1)"><title>EX-04 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="374" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">4/4</text>
+  <g transform="translate(318 399.5) scale(1)"><title>EX-22 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(346 399.5) scale(1)"><title>EX-23 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(374 399.5) scale(1)"><title>EX-33 passed</title><rect width="21" height="21" rx="5" fill="#265acb"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="594" y="417" fill="#265acb" font-size="19" font-weight="700" text-anchor="end">3/3</text>
+  <rect x="627" y="16" width="310" height="103" rx="12" fill="#d9f4ec"/>
+  <text x="643" y="47" fill="#08796e" font-size="19" font-weight="650" text-anchor="start">LangGraph + SQLite</text>
+  <text x="643" y="94" fill="#08796e" font-size="36" font-weight="700" text-anchor="start">36/36</text>
+  <text x="920" y="92" fill="#08796e" font-size="27" font-weight="700" text-anchor="end">100%</text>
+  <g transform="translate(643 141.5) scale(1)"><title>EX-05 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 141.5) scale(1)"><title>EX-06 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 141.5) scale(1)"><title>EX-07 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(727 141.5) scale(1)"><title>EX-08 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(755 141.5) scale(1)"><title>EX-09 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(783 141.5) scale(1)"><title>EX-10 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(811 141.5) scale(1)"><title>EX-11 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(839 141.5) scale(1)"><title>EX-35 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="159" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">8/8</text>
+  <g transform="translate(643 184.5) scale(1)"><title>EX-16 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 184.5) scale(1)"><title>EX-17 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 184.5) scale(1)"><title>EX-18 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(727 184.5) scale(1)"><title>EX-19 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(755 184.5) scale(1)"><title>EX-20 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(783 184.5) scale(1)"><title>EX-21 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="202" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">6/6</text>
+  <g transform="translate(643 227.5) scale(1)"><title>EX-24 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 227.5) scale(1)"><title>EX-25 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 227.5) scale(1)"><title>EX-26 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(727 227.5) scale(1)"><title>EX-27 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(755 227.5) scale(1)"><title>EX-28 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(783 227.5) scale(1)"><title>EX-36 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="245" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">6/6</text>
+  <g transform="translate(643 270.5) scale(1)"><title>EX-29 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 270.5) scale(1)"><title>EX-30 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 270.5) scale(1)"><title>EX-31 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(727 270.5) scale(1)"><title>EX-32 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(755 270.5) scale(1)"><title>EX-34 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="288" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">5/5</text>
+  <g transform="translate(643 313.5) scale(1)"><title>EX-12 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 313.5) scale(1)"><title>EX-13 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 313.5) scale(1)"><title>EX-14 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(727 313.5) scale(1)"><title>EX-15 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="331" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">4/4</text>
+  <g transform="translate(643 356.5) scale(1)"><title>EX-01 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 356.5) scale(1)"><title>EX-02 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 356.5) scale(1)"><title>EX-03 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(727 356.5) scale(1)"><title>EX-04 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="374" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">4/4</text>
+  <g transform="translate(643 399.5) scale(1)"><title>EX-22 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(671 399.5) scale(1)"><title>EX-23 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(699 399.5) scale(1)"><title>EX-33 passed</title><rect width="21" height="21" rx="5" fill="#08796e"/><path d="M5 11l4 4 7-8" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="919" y="417" fill="#08796e" font-size="19" font-weight="700" text-anchor="end">3/3</text>
+  <text x="29" y="467" fill="#47657b" font-size="17" font-weight="500" text-anchor="start">One check = one scenario that passed all 5 runs.</text>
+  <text x="931" y="467" fill="#47657b" font-size="17" font-weight="600" text-anchor="end">180 attempts per engine</text>
+</svg>

@@ -2,7 +2,7 @@
 
 Apply on **Greenhouse** and **Workday** with one local profile. The agent adapts to different **ATS forms**, uploads your original resume PDF, and checks whether each submission went through.
 
-[Workflow](#application-workflow) · [Submission](#how-submission-works) · [Architecture](#agent-architecture) · [Implementation](#how-ats-fields-are-matched) · [Quick start](#quick-start) · [Reference](#reference)
+[Workflow](#application-workflow) · [Submission](#how-submission-works) · [Architecture](#agent-architecture) · [Implementation](#how-ats-fields-are-matched) · [Evaluation](#execution-benchmark) · [Quick start](#quick-start) · [Reference](#reference)
 
 ![A sample profile fills First Name and Last Name on Greenhouse and Given Name and Family Name on Workday.](docs/images/ats-forms.svg)
 
@@ -60,6 +60,25 @@ Each applicant tracking system (ATS) can label the email field differently. The 
 | Interpret an unfamiliar control | [Field classification](src/job_agent/field_semantics.py) uses labels and autocomplete hints to identify the requested information. |
 | Fill and verify the answer | [Playwright runtime](src/job_agent/python_runtime.py) checks the selected value. A typed search can leave a dropdown unselected. |
 | Record the outcome | The [CLI](src/job_agent/cli.py) saves the result in `execution-audit.json`. [SQLite](src/job_agent/db.py) tracks application history. |
+
+## Execution benchmark
+
+**Local development build · December 26, 2026**
+
+The native core and LangGraph each passed **36/36 scenarios (100%)** with the same SQLite safeguards. The graph implementation and benchmark runner are local to this build and are not included on `main`.
+
+![Offline results for both engines. Each passed 8 duplicate, 6 replay, 6 rate limit, 5 isolation, 4 distinct opening, 4 confirmation and 3 lost update scenarios in all five runs.](docs/images/execution-scenarios.svg)
+
+### Evaluation path
+
+| Step | What we checked |
+| --- | --- |
+| 1. Pair the inputs | Run the same 36 synthetic scenarios five times per engine. Match each pair by scenario ID and attempt number. |
+| 2. Exercise the safeguards | Start each attempt with a fresh SQLite database. Reuse it across batches within that attempt to test duplicate jobs, lost writes and employer-specific cooldowns. |
+| 3. Test recovery | Pause LangGraph before recording the outcome, then reopen the checkpoint. All 225 resumptions completed without repeating a simulated browser action. |
+| 4. Score each scenario | Check which browser calls ran, which actions were blocked, what was confirmed and whether the trace stayed connected. A single failed attempt fails the scenario. |
+
+**What 100% means** — All 360 attempts followed the expected rules. Stopping after a rate limit can be a pass. No live applications were sent, so this score cannot predict submission success on Greenhouse or Workday.
 
 ## Quick start
 
