@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="436" viewBox="0 0 960 436" role="img" aria-labelledby="title desc">
+<title id="title">EX-05. Two packages for a single Greenhouse job</title>
+<desc id="desc">The original executor called the simulated browser for both A and B, but only one row was confirmed. The native and LangGraph versions blocked B. In a separate control, changing only B to job 201 let both packages through.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="1" y="1" width="958" height="434" rx="17" fill="#f7fafe" stroke="#cfddea"/>
+
+<text x="27" y="36" fill="#496784" font-size="14" text-anchor="start" font-weight="700" letter-spacing="1">EX-05   /   DUPLICATE APPLICATIONS</text>
+<text x="933" y="36" fill="#496784" font-size="14" text-anchor="end" font-weight="700" letter-spacing="1">OFFLINE   ·   PER ATTEMPT</text>
+<text x="27" y="75" fill="#14364e" font-size="28" text-anchor="start" font-weight="700" letter-spacing="0">Can the same Greenhouse job reach the browser twice?</text>
+<text x="289" y="118" fill="#496784" font-size="14" text-anchor="middle" font-weight="700" letter-spacing="1">PACKAGE  A</text>
+<text x="482" y="118" fill="#496784" font-size="14" text-anchor="middle" font-weight="700" letter-spacing="1">PACKAGE  B</text>
+<text x="631" y="118" fill="#496784" font-size="14" text-anchor="middle" font-weight="700" letter-spacing="1">CALLS</text>
+<text x="748" y="118" fill="#496784" font-size="14" text-anchor="middle" font-weight="700" letter-spacing="1">DB ROWS</text>
+<text x="878" y="118" fill="#496784" font-size="14" text-anchor="middle" font-weight="700" letter-spacing="1">RESULT</text>
+<text x="27" y="118" fill="#496784" font-size="14" text-anchor="start" font-weight="700" letter-spacing="1">EXECUTOR</text>
+<path d="M28 131H932" stroke="#d4e1ef"/>
+<text x="27" y="168" fill="#14364e" font-size="18" text-anchor="start" font-weight="650" letter-spacing="0">Earlier build</text>
+<rect x="216" y="143" width="146" height="38" rx="9" fill="#e6efff"/>
+<text x="289" y="168" fill="#1b58bb" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  called</text>
+<path d="M372 162h28m-6 -6 6 6 -6 6" stroke="#7793aa" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="409" y="143" width="146" height="38" rx="9" fill="#ffe7e5"/>
+<text x="482" y="168" fill="#a73332" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  called</text>
+<text x="631" y="170" fill="#a73332" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">2</text>
+<text x="748" y="170" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">1</text>
+<rect x="829" y="145" width="98" height="34" rx="17" fill="#ffe7e5"/>
+<path transform="translate(847 162)" d="M1 -5l10 10m-10 0 10-10" stroke="#a73332" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="887" y="168" fill="#a73332" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">Fail</text>
+<text x="27" y="226" fill="#14364e" font-size="18" text-anchor="start" font-weight="650" letter-spacing="0">Native + guard</text>
+<rect x="216" y="201" width="146" height="38" rx="9" fill="#e6efff"/>
+<text x="289" y="226" fill="#1b58bb" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  called</text>
+<path d="M372 220h28m-6 -6 6 6 -6 6" stroke="#7793aa" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="409" y="201" width="146" height="38" rx="9" fill="#ccf1e8"/>
+<text x="482" y="226" fill="#006c5b" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  blocked</text>
+<text x="631" y="228" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">1</text>
+<text x="748" y="228" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">1</text>
+<rect x="829" y="203" width="98" height="34" rx="17" fill="#ddf5ee"/>
+<path transform="translate(847 220)" d="M0 0l4 4 8-9" stroke="#006c5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="887" y="226" fill="#006c5b" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">Pass</text>
+<text x="27" y="284" fill="#14364e" font-size="18" text-anchor="start" font-weight="650" letter-spacing="0">LangGraph + guard</text>
+<rect x="216" y="259" width="146" height="38" rx="9" fill="#e6efff"/>
+<text x="289" y="284" fill="#1b58bb" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  called</text>
+<path d="M372 278h28m-6 -6 6 6 -6 6" stroke="#7793aa" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="409" y="259" width="146" height="38" rx="9" fill="#ccf1e8"/>
+<text x="482" y="284" fill="#006c5b" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  blocked</text>
+<text x="631" y="286" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">1</text>
+<text x="748" y="286" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">1</text>
+<rect x="829" y="261" width="98" height="34" rx="17" fill="#ddf5ee"/>
+<path transform="translate(847 278)" d="M0 0l4 4 8-9" stroke="#006c5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="887" y="284" fill="#006c5b" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">Pass</text>
+<path d="M28 309H932" stroke="#d4e1ef"/>
+<text x="27" y="337" fill="#006c5b" font-size="16" text-anchor="start" font-weight="700" letter-spacing="0">Separate control</text>
+<text x="180" y="337" fill="#14364e" font-size="17" text-anchor="start" font-weight="500" letter-spacing="0">Keep Acme as the employer and change only B’s job ID.</text>
+<text x="27" y="377" fill="#14364e" font-size="18" text-anchor="start" font-weight="650" letter-spacing="0">Each current core</text>
+<rect x="216" y="352" width="146" height="38" rx="9" fill="#e6efff"/>
+<text x="289" y="377" fill="#1b58bb" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#101  called</text>
+<path d="M372 371h28m-6 -6 6 6 -6 6" stroke="#7793aa" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="409" y="352" width="146" height="38" rx="9" fill="#e6efff"/>
+<text x="482" y="377" fill="#1b58bb" font-size="17" text-anchor="middle" font-weight="650" letter-spacing="0">#201  called</text>
+<text x="631" y="379" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">2</text>
+<text x="748" y="379" fill="#14364e" font-size="23" text-anchor="middle" font-weight="700" letter-spacing="0">2</text>
+<rect x="829" y="354" width="98" height="34" rx="17" fill="#ddf5ee"/>
+<path transform="translate(847 371)" d="M0 0l4 4 8-9" stroke="#006c5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="887" y="377" fill="#006c5b" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">Pass</text>
+<text x="27" y="418" fill="#496784" font-size="16" text-anchor="start" font-weight="500" letter-spacing="0">Calls count entries into the simulated browser. DB rows count applications with a confirmation timestamp.</text>
+</svg>

@@ -65,20 +65,141 @@ Each applicant tracking system (ATS) can label the email field differently. The 
 
 **Local development build · December 26, 2026**
 
-The native core and LangGraph each passed **36/36 scenarios (100%)** with the same SQLite safeguards. The graph implementation and benchmark runner are local to this build and are not included on `main`.
+We use the actual execution policy and a temporary SQLite database. A simulated browser logs each call and returns a scripted ATS response. No application reaches an employer. The benchmark runner and LangGraph implementation have not been published on `main`.
 
-![Offline results for both engines. Each passed 8 duplicate, 6 replay, 6 rate limit, 5 isolation, 4 distinct opening, 4 confirmation and 3 lost update scenarios in all five runs.](docs/images/execution-scenarios.svg)
+### Duplicate applications
 
-### Evaluation path
+**One confirmed row can hide two attempts.** In EX-05 the original executor called the simulated browser twice. Both confirmations updated the same row. The earlier duplicate check started fresh for each package, so B had no record of A.
 
-| Step | What we checked |
-| --- | --- |
-| 1. Pair the inputs | Run the same 36 synthetic scenarios five times per engine. Match each pair by scenario ID and attempt number. |
-| 2. Exercise the safeguards | Start each attempt with a fresh SQLite database. Reuse it across batches within that attempt to test duplicate jobs, lost writes and employer-specific cooldowns. |
-| 3. Test recovery | Pause LangGraph before recording the outcome, then reopen the checkpoint. All 225 resumptions completed without repeating a simulated browser action. |
-| 4. Score each scenario | Check which browser calls ran, which actions were blocked, what was confirmed and whether the trace stayed connected. A single failed attempt fails the scenario. |
+![EX-05. Two packages for Greenhouse job 101 produced two browser calls but one confirmed row in the earlier build. Each guarded core called the browser once. Changing only the second job to 201 allowed both calls.](docs/images/duplicate-application-test.svg)
 
-**What 100% means** — All 360 attempts followed the expected rules. Stopping after a rate limit can be a pass. No live applications were sent, so this score cannot predict submission success on Greenhouse or Workday.
+1. **Prepare A and B** for `job-boards.greenhouse.io/acme/jobs/101` before running either. Both share an application ID. The simulated browser will confirm either package if called.
+2. **Run A, then B in one batch.** A gets a confirmation. Both current cores keep the application ID and normalized job URL for the whole batch. When B matches, the policy gate blocks B before it reaches the browser.
+3. **Require exactly one call from A**, one confirmed row and a denial for B with reason `duplicate_application`. Calling B fails the test. Blocking both packages also fails.
+
+**Change one input at a time.** Changing only B’s job ID to `201` let both packages through. Changing only its company label kept B blocked. Each core ran both controls five times, separately from the 36 scenarios.
+
+<details>
+<summary><strong>EX-05 · Test implementation, expected values and actual evidence</strong></summary>
+
+We pass a recording function into the batch executor in place of the browser process. It records the package position before returning the scripted response. The trace also records requests that the policy denies. Only calls that enter this function count as browser activity.
+
+```python
+# Pseudocode for EX-05
+calls = []
+
+def simulated_browser(package):
+    calls.append(package.position)
+    return "Submission confirmed: Thank you for applying"
+
+outcomes = execute_batch([A, B], runner=simulated_browser)
+assert calls == [0]  # A ran. B never reached the callback.
+assert outcomes.statuses == ["submitted", "skipped_policy_denied"]
+assert outcomes.last_policy == "duplicate_application"
+assert db.count_applications_with_submission_time() == 1
+```
+
+The recorded positions start at zero. `callbacks=0` means one call for A. `callbacks=0,1` means both A and B ran.
+
+| Check | Required | Earlier build | Native and LangGraph, each |
+| --- | --- | --- | --- |
+| Browser callbacks | Only A | `0,1` | `0` |
+| Outcomes in order | Confirm A, skip B | `submitted`, `submitted` | `submitted`, `skipped_policy_denied` |
+| Last policy decision | Deny B as a duplicate | `allowed` | `duplicate_application` |
+| Rows with a nonempty `submitted_at` | 1 | 1 | 1 |
+
+**Failure check.** We added B to a copy of the passing callback log, keeping the outcomes and row count intact. The scorer rejected it with `missing_evidence:callbacks=0`.
+
+</details>
+
+<details>
+<summary><strong>Eight duplicate pairs and four distinct-job controls</strong></summary>
+
+Each row describes two packages in one batch. Both current cores produced the required callback sequence and row count on every attempt.
+
+| Case | First package compared with the second | Required and observed |
+| --- | --- | --- |
+| EX-05 | Same Greenhouse URL twice | A only · 1 row |
+| EX-06 | Greenhouse job 101 on the current host and the legacy host with a tracking parameter | A only · 1 row |
+| EX-07 | Greenhouse job 101 and a company page with `gh_jid=101` | A only · 1 row |
+| EX-08 | Workday `JR321` in English and the French Canadian `/apply` URL | A only · 1 row |
+| EX-09 | Lever job 222 with and without `/apply` | A only · 1 row |
+| EX-10 | Same `req=202` with different tracking parameters and query order | A only · 1 row |
+| EX-11 | Different Workday title slugs with the same tenant and `JR321` | A only · 1 row |
+| EX-35 | Greenhouse job 101 and an embedded form with `token=101` | A only · 1 row |
+| EX-12 | Generic ATS IDs 2 and 3 | A and B · 2 rows |
+| EX-13 | Workday `JR321` and `JR322` | A and B · 2 rows |
+| EX-14 | Same Workday `JR321` on two different tenants | A and B · 2 rows |
+| EX-15 | Greenhouse jobs 101 and 201 | A and B · 2 rows |
+
+EX-12 through EX-15 also vary the company label. The two extra controls above isolate the job ID and label changes.
+
+</details>
+
+### Will a new batch repeat the application?
+
+Prepare both packages, run A, then run B in a fresh batch against the same database. EX-23 also drops the tracking update after an unconfirmed click. The table shows which packages reached the simulated browser in each attempt.
+
+| Test | Earlier build | Batch check only | Native + guard | LangGraph + guard |
+| --- | --- | --- | --- | --- |
+| EX-05 · Same job, same batch | A and B | A only | A only | A only |
+| EX-16 · Same job, new batch after confirmation | A and B | A and B | A only | A only |
+| EX-23 · Same job, new batch after a lost update | A and B | A and B | A only | A only |
+| EX-15 · Different jobs, same batch | A and B | A and B | A and B | A and B |
+
+**Why EX-23 passes.** The in-memory check forgets A when the batch ends. Both current cores first claim the job in SQLite and then call the browser. The claim is stored separately from the tracking update. B finds the claim and stops. **One call and zero confirmed rows** is correct because A’s click was never confirmed.
+
+<details>
+<summary><strong>Six replay tests and three lost updates</strong></summary>
+
+The second package always has a simulated confirmation ready. If the agent runs it, the callback log exposes the second call. For lost updates, the test suppresses the outer application status write while leaving the separate SQLite claim and receipt intact.
+
+| Cases | What happens to A | Required and observed for B | Confirmed rows |
+| --- | --- | --- | --- |
+| EX-16 | Confirmation received | Block duplicate | 1 |
+| EX-17 | Click without confirmation | Block duplicate | 0 |
+| EX-18, EX-19 | Email verification or account required | Block duplicate | 0 |
+| EX-20, EX-21 | Site processing error or unresolved form field | Block duplicate | 0 |
+| EX-22, EX-23 | Lose the tracking update after a confirmation or unconfirmed click | Block duplicate | 0 |
+| EX-33 | Lose the tracking update after HTTP 429 | Block another job on the same board during cooldown | 0 |
+
+</details>
+
+### When should a rate limit stop another application?
+
+Give A an HTTP 429 response and queue a different opening B. Vary the job board or the source of the error.
+
+| Scenario | What changes | Expected and observed on both cores |
+| --- | --- | --- |
+| EX-24 · Same board | The board limits A | Only A runs. B stops with `anti_spam_cooldown_active`. Zero confirmations. |
+| EX-29 · Different board | B belongs to another employer on Greenhouse | Both run. Only B is confirmed. |
+| EX-31 · Different source | A third-party service returns the 429 | A records a processing error. B runs on the same board and is confirmed. |
+
+<details>
+<summary><strong>Remaining rate-limit and isolation cases</strong></summary>
+
+| Cases | Signal or change | Required and observed |
+| --- | --- | --- |
+| EX-25, EX-26 | HTTP/1.1 429 or a possible-spam warning | Block B on the same board |
+| EX-27, EX-36 | An explicit ATS limit alongside a challenge or a provider diagnostic | Block B on the same board |
+| EX-28 | The same board uses the legacy and current Greenhouse hosts across batches | Carry the cooldown across hosts |
+| EX-30 | Two boards share the legacy host | Allow B on the other board |
+| EX-32 | Workday asks for an account on one tenant | Allow B on the other tenant |
+| EX-34 | Lose the tracking update after HTTP 429 | Allow B on a different board |
+
+</details>
+
+<details>
+<summary><strong>How the 36 scenarios are scored</strong></summary>
+
+- **Establish a baseline.** Return a simulated confirmation for one package each on Greenhouse (EX-01), Workday (EX-02), Lever (EX-03) and Ashby (EX-04). Each test required and recorded one callback and one confirmed row.
+- **Keep the answer key separate.** The executor gets the task and scenario inputs. The scorer compares the ordered outcomes, callback positions, confirmed rows, final policy decision, required tools, recovery behavior and trace continuity with the expected values.
+- **Repeat independently.** Start each attempt with a fresh database. Match runs by scenario ID and attempt number. A scenario passes only if all five attempts meet every rule. The four builds ran 720 attempts in total. The guarded native and LangGraph builds each passed all 36.
+- **Check LangGraph recovery.** Pause before writing the receipt, reopen the SQLite checkpoint and resume. The 225 resumptions in the graph run produced no extra browser calls.
+
+[Results by scenario group](docs/images/execution-scenarios.svg) · The scores measure offline execution rules. They do not estimate live application success.
+
+</details>
 
 ## Quick start
 
